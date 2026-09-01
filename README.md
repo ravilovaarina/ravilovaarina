@@ -6,7 +6,6 @@ Data Science & Business Analytics student at HSE University, focused on quantita
 
 - **Market Resilience in Limit-Order-Book Models** — heterogeneous-agent simulations, Monte Carlo experiments, market microstructure and liquidity.
 - **LLM Agents & Experimental Economics** — trust, cooperation and promise-keeping in LLM agents.
-- **Data / ML project** — coming soon.
 
 ## Research Interests
 
