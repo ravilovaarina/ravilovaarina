@@ -1,16 +1,21 @@
-## Hi there 👋
+# Arina Ravilova
 
-<!--
-**ravilovaarina/ravilovaarina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science & Business Analytics student at HSE University, focused on quantitative finance, market microstructure, stochastic/statistical modelling, and machine learning.
 
-Here are some ideas to get you started:
+## Research & Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Market Resilience in Limit-Order-Book Models** — heterogeneous-agent simulations, Monte Carlo experiments, market microstructure and liquidity.
+- **LLM Agents & Experimental Economics** — trust, cooperation and promise-keeping in LLM agents.
+- **Data / ML project** — coming soon.
+
+## Research Interests
+
+Quantitative finance · Market microstructure · Stochastic modelling · Agent-based modelling · Machine learning
+
+## Technical Stack
+
+Python · pandas · NumPy · SciPy · scikit-learn · statsmodels · SQL · C++ · Git · Jupyter
+
+## Contact
+
+[Email](mailto:ravilova.arina06@gmail.com)
